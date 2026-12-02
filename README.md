@@ -20,6 +20,6 @@ News_dataset/isot/Fake.csv
 News_dataset/isot/True.csv
 
 ## Additional Materials
-- `code/` — Jupyter notebook with the full pipeline (preprocessing, models, transfer tests, explainability) (IPYNB)
+- 'code/' — Jupyter notebook with the full pipeline (preprocessing, models, transfer tests, explainability) (IPYNB)
 - `outputs/` — result tables (CSV) and figures (PNG) used in the dissertation
 - `presentation/` — presentation slides (PDF)
