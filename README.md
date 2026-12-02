@@ -1,6 +1,6 @@
 # 11054759_DATA72000_AdditionalMaterials
 
-Code and results for *Fake News Detection Using Machine Learning and Deep Learning Approaches*.
+Additional materials for *Fake News Detection Using Machine Learning and Deep Learning Approaches*.
 
 ## Data (not included)
 Two public datasets are used.
