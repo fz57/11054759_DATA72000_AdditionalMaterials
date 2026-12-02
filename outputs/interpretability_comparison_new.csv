@@ -1,0 +1,6 @@
+Model,Interpretability,Method,Granularity,Limitation
+Naive Bayes,High,Log-probability difference of unigram features,Global (vocabulary-level),Assumes feature independence; ignores word order
+Logistic Regression,High,Feature coefficients (β weights) of unigram features,Global (feature-level),Linear boundary; misses non-linear interactions
+SVM,Medium,Decision function weight vector of unigram features,Global (feature-level),Interpretability of feature weights is less than probability coefficients.
+Random Forest,Medium-High,Gini importance + SHAP values,Global & local (instance-level via SHAP),Averaged importance can mask individual tree-level decision patterns
+Bi-LSTM,Low,Input gradients,Local (sequence-level),Complex sequential model; requires additional tools (LIME/SHAP)

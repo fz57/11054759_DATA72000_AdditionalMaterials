@@ -1,0 +1,6 @@
+Model,Interpretability,Method,Granularity,Limitation
+Naive Bayes,High,Log-probability ratio per word,Global (vocabulary-level),Assumes feature independence; ignores word order
+Logistic Regression,High,Feature coefficients (β weights),Global (feature-level),Linear boundary; misses non-linear interactions
+SVM,Medium,Decision function weight vector,Global (feature-level),Calibration wrapper dilutes direct interpretation
+Random Forest,Medium-High,Gini importance & SHAP values,Global & local (instance-level via SHAP),Averaged importance can mask individual tree logic
+LSTM,Low,Input gradients,Local (sequence-level),Black-box; requires additional tools
